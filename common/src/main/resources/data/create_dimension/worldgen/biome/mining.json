@@ -27,7 +27,9 @@
     [],
     [],
     [],
-    [],
+    [
+      "create_dimension:layered_ores_placed"
+    ],
     [],
     [],
     [],

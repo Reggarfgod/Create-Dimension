@@ -1,5 +1,6 @@
 package com.reggarf.mods.create_dimension;
 
+import com.reggarf.mods.create_dimension.api.WelcomePlugin;
 import com.reggarf.mods.create_dimension.config.ModConfig;
 import com.reggarf.mods.create_dimension.registry.ModBlocks;
 import com.reggarf.mods.create_dimension.registry.ModItems;
@@ -51,6 +52,8 @@ public class CreateDimensionMod {
 		ModItems.register();
 		ModTabs.REGISTRY.register(modEventBus);
 		ModFeatures.REGISTRY.register(modEventBus);
+
+        WelcomePlugin.register();
 
         RegistrateDistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> CreateDimensionModClient.onCtorClient(modEventBus));
 	}

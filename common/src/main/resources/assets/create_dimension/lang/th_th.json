@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "ดินแดนจักรกลไอน้ำ",
+  "item.create_dimension.steamworks_realm": "ที่จุดไฟประตูมิติแดนจักรกลไอน้ำ",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "ใช้ที่จุดไฟนี้กับกรอบประตูมิติที่ทำจากปลอกรถไฟ เพื่อเปิดประตูสู่ดินแดนจักรกลไอน้ำ\n§7คราฟต์ด้วยโลหะผสมแอนดีไซต์และหินเหล็กไฟ",
+
+  "create_dimension.ponder.train_portal.header": "การสร้างและจุดไฟประตูมิติแดนจักรกลไอน้ำ",
+  "create_dimension.ponder.train_portal.text_1": "สร้างกรอบขนาด 2x3 ด้วยปลอกรถไฟ",
+  "create_dimension.ponder.train_portal.text_2": "แล้วจุดไฟด้วยที่จุดไฟแดนจักรกลไอน้ำเพื่อเปิดประตูมิติ",
+  "create_dimension.ponder.train_portal.text_3": "§7รถไฟสามารถวิ่งผ่านประตูมิติได้เช่นเดียวกับประตูเนเธอร์\nเพียงวางรางรถไฟไว้ด้านหน้าประตูมิติโดยตรงเพื่อเชื่อมเส้นทางข้ามมิติ!",
+  "create_dimension.ponder.tag.portal": "ประตูมิติ",
+
+  "jer.dim.create_dimension:steamworks_realm": "ดินแดนจักรกลไอน้ำ",
+  "jer.dim.create_dimension.steamworks_realm": "ดินแดนจักรกลไอน้ำ",
+  "jer.dim.steamworks_realm": "ดินแดนจักรกลไอน้ำ"
+}

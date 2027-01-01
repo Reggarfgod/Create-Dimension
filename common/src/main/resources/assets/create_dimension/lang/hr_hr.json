@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Parno Kraljevstvo",
+  "item.create_dimension.steamworks_realm": "Upaljač portala Parnog Kraljevstva",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Upotrijebi ovaj upaljač na okviru portala od kućišta vlaka kako bi otvorio prolaz do Parnog Kraljevstva.\n§7Izrađuje se od legure andezita i kremena.",
+
+  "create_dimension.ponder.train_portal.header": "Izrada i paljenje portala Parnog Kraljevstva",
+  "create_dimension.ponder.train_portal.text_1": "Izgradi okvir 2x3 koristeći kućišta vlaka",
+  "create_dimension.ponder.train_portal.text_2": "i zapali ga upaljačem Parnog Kraljevstva da otvoriš portal.",
+  "create_dimension.ponder.train_portal.text_3": "§7Vlakovi mogu prolaziti kroz portal baš kao i kroz Nether portal.\nSamo postavi tračnice izravno ispred portala kako bi povezao svoje pruge između dimenzija!",
+  "create_dimension.ponder.tag.portal": "Portal",
+
+  "jer.dim.create_dimension:steamworks_realm": "Parno Kraljevstvo",
+  "jer.dim.create_dimension.steamworks_realm": "Parno Kraljevstvo",
+  "jer.dim.steamworks_realm": "Parno Kraljevstvo"
+}

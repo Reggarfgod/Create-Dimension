@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Vương quốc Hơi nước",
+  "item.create_dimension.steamworks_realm": "Đồ châm cổng Vương quốc Hơi nước",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Sử dụng đồ châm này lên khung cổng bằng vỏ tàu hỏa để mở lối vào Vương quốc Hơi nước.\n§7Chế tạo từ hợp kim andesit và đá lửa.",
+
+  "create_dimension.ponder.train_portal.header": "Tạo và kích hoạt cổng Vương quốc Hơi nước",
+  "create_dimension.ponder.train_portal.text_1": "Xây khung 2x3 bằng vỏ tàu hỏa",
+  "create_dimension.ponder.train_portal.text_2": "và kích hoạt bằng đồ châm Vương quốc Hơi nước để mở cổng.",
+  "create_dimension.ponder.train_portal.text_3": "§7Tàu hỏa có thể đi qua cổng giống như Cổng Nether.\nChỉ cần đặt đường ray ngay trước cổng để kết nối tuyến đường giữa các chiều không gian!",
+  "create_dimension.ponder.tag.portal": "Cổng",
+
+  "jer.dim.create_dimension:steamworks_realm": "Vương quốc Hơi nước",
+  "jer.dim.create_dimension.steamworks_realm": "Vương quốc Hơi nước",
+  "jer.dim.steamworks_realm": "Vương quốc Hơi nước"
+}

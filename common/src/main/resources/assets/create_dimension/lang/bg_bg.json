@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Парно царство",
+  "item.create_dimension.steamworks_realm": "Запалка за портал на Парното царство",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Използвайте тази запалка върху рамка на портал от влакова обшивка, за да отворите врата към Парното царство.\n§7Изработва се от андезитна сплав и кремък.",
+
+  "create_dimension.ponder.train_portal.header": "Създаване и запалване на портал към Парното царство",
+  "create_dimension.ponder.train_portal.text_1": "Постройте рамка 2x3 от влакова обшивка",
+  "create_dimension.ponder.train_portal.text_2": "и я запалете със запалката на Парното царство, за да отворите портала.",
+  "create_dimension.ponder.train_portal.text_3": "§7Влаковете могат да преминават през портала точно както през портал към Недъра.\nПросто поставете релси директно пред портала, за да свържете линиите си между измеренията!",
+  "create_dimension.ponder.tag.portal": "Портал",
+
+  "jer.dim.create_dimension:steamworks_realm": "Парно царство",
+  "jer.dim.create_dimension.steamworks_realm": "Парно царство",
+  "jer.dim.steamworks_realm": "Парно царство"
+}

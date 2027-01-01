@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Kraina Pary",
+  "item.create_dimension.steamworks_realm": "Zapalnik portalu do Krainy Pary",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Użyj tego zapalnika na ramie portalu z obudowy kolejowej, aby otworzyć przejście do Krainy Pary.\n§7Wytwarzany ze stopu andezytu i krzemienia.",
+
+  "create_dimension.ponder.train_portal.header": "Tworzenie i zapalanie portalu do Krainy Pary",
+  "create_dimension.ponder.train_portal.text_1": "Zbuduj ramę 2x3 z obudowy kolejowej",
+  "create_dimension.ponder.train_portal.text_2": "i podpal ją zapalnikiem Krainy Pary, aby otworzyć portal.",
+  "create_dimension.ponder.train_portal.text_3": "§7Pociągi mogą przejeżdżać przez portal tak samo jak przez portal do Netheru.\nPo prostu połóż tory bezpośrednio przed portalem, aby połączyć trasy między wymiarami!",
+  "create_dimension.ponder.tag.portal": "Portal",
+
+  "jer.dim.create_dimension:steamworks_realm": "Kraina Pary",
+  "jer.dim.create_dimension.steamworks_realm": "Kraina Pary",
+  "jer.dim.steamworks_realm": "Kraina Pary"
+}

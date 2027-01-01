@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Dampfwerk-Reich",
+  "item.create_dimension.steamworks_realm": "Dampfwerk-Reich-Portalanzünder",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Verwende diesen Anzünder an einem Portalrahmen aus Zuggehäusen, um ein Tor zum Dampfwerk-Reich zu öffnen.\n§7Herstellung aus Andesitlegierung und Feuerstein.",
+
+  "create_dimension.ponder.train_portal.header": "Ein Dampfwerk-Reich-Portal bauen und anzünden",
+  "create_dimension.ponder.train_portal.text_1": "Baue einen 2x3-Rahmen aus Zuggehäusen",
+  "create_dimension.ponder.train_portal.text_2": "und zünde ihn mit dem Dampfwerk-Reich-Portalanzünder an, um das Portal zu öffnen.",
+  "create_dimension.ponder.train_portal.text_3": "§7Züge können das Portal genau wie ein Netherportal durchfahren.\nPlatziere einfach Schienen direkt vor dem Portal, um deine Strecken über Dimensionen hinweg zu verbinden!",
+  "create_dimension.ponder.tag.portal": "Portal",
+
+  "jer.dim.create_dimension:steamworks_realm": "Dampfwerk-Reich",
+  "jer.dim.create_dimension.steamworks_realm": "Dampfwerk-Reich",
+  "jer.dim.steamworks_realm": "Dampfwerk-Reich"
+}

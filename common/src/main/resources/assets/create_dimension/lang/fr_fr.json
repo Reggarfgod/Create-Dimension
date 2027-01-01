@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Royaume de la Vapeur",
+  "item.create_dimension.steamworks_realm": "Allumeur de portail du Royaume de la Vapeur",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Utilisez cet allumeur sur un cadre de portail en blindage ferroviaire pour ouvrir une passerelle vers le Royaume de la Vapeur.\n§7Se fabrique avec un alliage d'andésite et du silex.",
+
+  "create_dimension.ponder.train_portal.header": "Créer et allumer un portail du Royaume de la Vapeur",
+  "create_dimension.ponder.train_portal.text_1": "Construisez un cadre de 2x3 avec du blindage ferroviaire",
+  "create_dimension.ponder.train_portal.text_2": "et allumez-le avec l'allumeur du Royaume de la Vapeur pour ouvrir le portail.",
+  "create_dimension.ponder.train_portal.text_3": "§7Les trains peuvent traverser le portail exactement comme un portail du Nether.\nPlacez simplement des rails directement devant le portail pour relier vos lignes entre les dimensions !",
+  "create_dimension.ponder.tag.portal": "Portail",
+
+  "jer.dim.create_dimension:steamworks_realm": "Royaume de la Vapeur",
+  "jer.dim.create_dimension.steamworks_realm": "Royaume de la Vapeur",
+  "jer.dim.steamworks_realm": "Royaume de la Vapeur"
+}

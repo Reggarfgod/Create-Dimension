@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "蒸気機関の領域",
+  "item.create_dimension.steamworks_realm": "蒸気機関の領域ポータル点火器",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "列車ケーシングのポータル枠にこの点火器を使うと、蒸気機関の領域へのゲートが開きます。\n§7安山岩合金と火打石でクラフトできます。",
+
+  "create_dimension.ponder.train_portal.header": "蒸気機関の領域ポータルの作成と点火",
+  "create_dimension.ponder.train_portal.text_1": "列車ケーシングを使って2x3の枠を作ります",
+  "create_dimension.ponder.train_portal.text_2": "蒸気機関の領域ポータル点火器で点火するとポータルが開きます。",
+  "create_dimension.ponder.train_portal.text_3": "§7列車はネザーポータルと同じようにこのポータルを通過できます。\nポータルの目の前に線路を置くだけで、ディメンションを越えて路線を繋げられます！",
+  "create_dimension.ponder.tag.portal": "ポータル",
+
+  "jer.dim.create_dimension:steamworks_realm": "蒸気機関の領域",
+  "jer.dim.create_dimension.steamworks_realm": "蒸気機関の領域",
+  "jer.dim.steamworks_realm": "蒸気機関の領域"
+}

@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Парно краљевство",
+  "item.create_dimension.steamworks_realm": "Упаљач портала Парног краљевства",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Користи овај упаљач на раму портала од кућишта воза да отвориш пролаз ка Парном краљевству.\n§7Прави се од легуре андезита и кремена.",
+
+  "create_dimension.ponder.train_portal.header": "Прављење и паљење портала Парног краљевства",
+  "create_dimension.ponder.train_portal.text_1": "Изгради рам 2x3 користећи кућишта воза",
+  "create_dimension.ponder.train_portal.text_2": "и запали га упаљачем Парног краљевства да отвориш портал.",
+  "create_dimension.ponder.train_portal.text_3": "§7Возови могу да пролазе кроз портал исто као кроз Недер портал.\nСамо постави шине директно испред портала да повежеш пруге између димензија!",
+  "create_dimension.ponder.tag.portal": "Портал",
+
+  "jer.dim.create_dimension:steamworks_realm": "Парно краљевство",
+  "jer.dim.create_dimension.steamworks_realm": "Парно краљевство",
+  "jer.dim.steamworks_realm": "Парно краљевство"
+}

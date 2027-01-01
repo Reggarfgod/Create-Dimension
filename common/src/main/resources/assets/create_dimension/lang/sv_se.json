@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Ångverksriket",
+  "item.create_dimension.steamworks_realm": "Ångverksrikets portaltändare",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Använd denna tändare på en portalram av tåghölje för att öppna en passage till Ångverksriket.\n§7Tillverkas av andesitlegering och flinta.",
+
+  "create_dimension.ponder.train_portal.header": "Skapa och tända en portal till Ångverksriket",
+  "create_dimension.ponder.train_portal.text_1": "Bygg en 2x3-ram med tåghöljen",
+  "create_dimension.ponder.train_portal.text_2": "och tänd den med Ångverksrikets tändare för att öppna portalen.",
+  "create_dimension.ponder.train_portal.text_3": "§7Tåg kan åka genom portalen precis som genom en Netherportal.\nPlacera bara spår direkt framför portalen för att koppla ihop dina järnvägar mellan dimensioner!",
+  "create_dimension.ponder.tag.portal": "Portal",
+
+  "jer.dim.create_dimension:steamworks_realm": "Ångverksriket",
+  "jer.dim.create_dimension.steamworks_realm": "Ångverksriket",
+  "jer.dim.steamworks_realm": "Ångverksriket"
+}

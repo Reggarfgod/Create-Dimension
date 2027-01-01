@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Alam Uap",
+  "item.create_dimension.steamworks_realm": "Pemantik Portal Alam Uap",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Gunakan pemantik ini pada bingkai portal casing kereta untuk membuka gerbang menuju Alam Uap.\n§7Dibuat dari paduan andesit dan batu api.",
+
+  "create_dimension.ponder.train_portal.header": "Membuat dan Menyalakan Portal Alam Uap",
+  "create_dimension.ponder.train_portal.text_1": "Bangun bingkai 2x3 menggunakan casing kereta",
+  "create_dimension.ponder.train_portal.text_2": "lalu nyalakan dengan Pemantik Alam Uap untuk membuka portal.",
+  "create_dimension.ponder.train_portal.text_3": "§7Kereta dapat melewati portal ini seperti Portal Nether.\nCukup letakkan rel tepat di depan portal untuk menghubungkan jalur antardimensi!",
+  "create_dimension.ponder.tag.portal": "Portal",
+
+  "jer.dim.create_dimension:steamworks_realm": "Alam Uap",
+  "jer.dim.create_dimension.steamworks_realm": "Alam Uap",
+  "jer.dim.steamworks_realm": "Alam Uap"
+}

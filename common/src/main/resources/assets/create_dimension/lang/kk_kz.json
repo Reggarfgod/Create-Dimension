@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Бу патшалығы",
+  "item.create_dimension.steamworks_realm": "Бу патшалығы портал тұтатқышы",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Бу патшалығына өтетін қақпаны ашу үшін бұл тұтатқышты пойыз қаптамасынан жасалған портал жақтауында қолданыңыз.\n§7Андезит қорытпасы мен шақпақтастан жасалады.",
+
+  "create_dimension.ponder.train_portal.header": "Бу патшалығы порталын жасау және тұтату",
+  "create_dimension.ponder.train_portal.text_1": "Пойыз қаптамаларын пайдаланып 2x3 жақтау салыңыз",
+  "create_dimension.ponder.train_portal.text_2": "және порталды ашу үшін оны Бу патшалығы тұтатқышымен тұтатыңыз.",
+  "create_dimension.ponder.train_portal.text_3": "§7Пойыздар бұл порталдан Незер порталы сияқты өте алады.\nӨлшемдер арасында рельстеріңізді жалғау үшін порталдың дәл алдына рельс төсесеңіз жеткілікті!",
+  "create_dimension.ponder.tag.portal": "Портал",
+
+  "jer.dim.create_dimension:steamworks_realm": "Бу патшалығы",
+  "jer.dim.create_dimension.steamworks_realm": "Бу патшалығы",
+  "jer.dim.steamworks_realm": "Бу патшалығы"
+}

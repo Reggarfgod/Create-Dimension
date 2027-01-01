@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "蒸汽之境",
+  "item.create_dimension.steamworks_realm": "蒸汽之境傳送門點火器",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "在列車機殼傳送門框架上使用此點火器，即可開啟通往蒸汽之境的大門。\n§7使用安山合金和燧石合成。",
+
+  "create_dimension.ponder.train_portal.header": "建立並點燃蒸汽之境傳送門",
+  "create_dimension.ponder.train_portal.text_1": "使用列車機殼建造一個 2x3 的框架",
+  "create_dimension.ponder.train_portal.text_2": "使用蒸汽之境點火器點燃它以開啟傳送門。",
+  "create_dimension.ponder.train_portal.text_3": "§7列車可以像穿過地獄傳送門一樣穿過此傳送門。\n只需在傳送門正前方放置軌道，即可跨維度連接你的鐵路！",
+  "create_dimension.ponder.tag.portal": "傳送門",
+
+  "jer.dim.create_dimension:steamworks_realm": "蒸汽之境",
+  "jer.dim.create_dimension.steamworks_realm": "蒸汽之境",
+  "jer.dim.steamworks_realm": "蒸汽之境"
+}

@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "ಸ್ಟೀಮ್‌ವರ್ಕ್ಸ್ ಲೋಕ",
+  "item.create_dimension.steamworks_realm": "ಸ್ಟೀಮ್‌ವರ್ಕ್ಸ್ ಲೋಕ ಪೋರ್ಟಲ್ ಇಗ್ನೈಟರ್",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "ಸ್ಟೀಮ್‌ವರ್ಕ್ಸ್ ಲೋಕಕ್ಕೆ ದ್ವಾರ ತೆರೆಯಲು ರೈಲು ಕೇಸಿಂಗ್ ಪೋರ್ಟಲ್ ಫ್ರೇಮ್ ಮೇಲೆ ಈ ಇಗ್ನೈಟರ್ ಬಳಸಿ.\n§7ಆಂಡೆಸೈಟ್ ಮಿಶ್ರಲೋಹ ಮತ್ತು ಚಕಮಕಿ ಕಲ್ಲಿನಿಂದ ತಯಾರಿಸಿ.",
+
+  "create_dimension.ponder.train_portal.header": "ಸ್ಟೀಮ್‌ವರ್ಕ್ಸ್ ಲೋಕ ಪೋರ್ಟಲ್ ರಚನೆ ಮತ್ತು ಹೊತ್ತಿಸುವಿಕೆ",
+  "create_dimension.ponder.train_portal.text_1": "ರೈಲು ಕೇಸಿಂಗ್ ಬಳಸಿ 2x3 ಫ್ರೇಮ್ ನಿರ್ಮಿಸಿ",
+  "create_dimension.ponder.train_portal.text_2": "ಪೋರ್ಟಲ್ ತೆರೆಯಲು ಸ್ಟೀಮ್‌ವರ್ಕ್ಸ್ ಲೋಕ ಇಗ್ನೈಟರ್‌ನಿಂದ ಹೊತ್ತಿಸಿ.",
+  "create_dimension.ponder.train_portal.text_3": "§7ನೆದರ್ ಪೋರ್ಟಲ್‌ನಂತೆಯೇ ರೈಲುಗಳು ಈ ಪೋರ್ಟಲ್ ಮೂಲಕ ಹಾದುಹೋಗಬಹುದು.\nಆಯಾಮಗಳ ನಡುವೆ ನಿಮ್ಮ ರೈಲು ಹಳಿಗಳನ್ನು ಜೋಡಿಸಲು ಪೋರ್ಟಲ್‌ನ ಎದುರೇ ಹಳಿಗಳನ್ನು ಹಾಕಿ!",
+  "create_dimension.ponder.tag.portal": "ಪೋರ್ಟಲ್",
+
+  "jer.dim.create_dimension:steamworks_realm": "ಸ್ಟೀಮ್‌ವರ್ಕ್ಸ್ ಲೋಕ",
+  "jer.dim.create_dimension.steamworks_realm": "ಸ್ಟೀಮ್‌ವರ್ಕ್ಸ್ ಲೋಕ",
+  "jer.dim.steamworks_realm": "ಸ್ಟೀಮ್‌ವರ್ಕ್ಸ್ ಲೋಕ"
+}

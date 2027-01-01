@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Tărâmul Aburului",
+  "item.create_dimension.steamworks_realm": "Aprinzător de Portal al Tărâmului Aburului",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Folosește acest aprinzător pe un cadru de portal din carcasă de tren pentru a deschide o poartă către Tărâmul Aburului.\n§7Se fabrică din aliaj de andezit și cremene.",
+
+  "create_dimension.ponder.train_portal.header": "Crearea și aprinderea unui portal al Tărâmului Aburului",
+  "create_dimension.ponder.train_portal.text_1": "Construiește un cadru 2x3 folosind carcase de tren",
+  "create_dimension.ponder.train_portal.text_2": "și aprinde-l cu Aprinzătorul Tărâmului Aburului pentru a deschide portalul.",
+  "create_dimension.ponder.train_portal.text_3": "§7Trenurile pot trece prin portal la fel ca printr-un portal din Nether.\nPlasează pur și simplu șine direct în fața portalului pentru a conecta liniile între dimensiuni!",
+  "create_dimension.ponder.tag.portal": "Portal",
+
+  "jer.dim.create_dimension:steamworks_realm": "Tărâmul Aburului",
+  "jer.dim.create_dimension.steamworks_realm": "Tărâmul Aburului",
+  "jer.dim.steamworks_realm": "Tărâmul Aburului"
+}

@@ -32,3 +32,10 @@ type="required"
 versionRange="[6,6.1.0)"
 ordering="AFTER"
 side="BOTH"
+
+[[dependencies."${mod_id}"]]
+modId="better_lib"
+type="required"
+versionRange="[3.0.0,)"
+ordering="AFTER"
+side="BOTH"

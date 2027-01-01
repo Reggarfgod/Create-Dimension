@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Reame del Vapore",
+  "item.create_dimension.steamworks_realm": "Accendino del Portale del Reame del Vapore",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Usa questo accendino su una cornice del portale in rivestimento ferroviario per aprire un varco verso il Reame del Vapore.\n§7Si fabbrica con lega di andesite e selce.",
+
+  "create_dimension.ponder.train_portal.header": "Creare e accendere un portale del Reame del Vapore",
+  "create_dimension.ponder.train_portal.text_1": "Costruisci una cornice 2x3 usando rivestimenti ferroviari",
+  "create_dimension.ponder.train_portal.text_2": "e accendila con l'accendino del Reame del Vapore per aprire il portale.",
+  "create_dimension.ponder.train_portal.text_3": "§7I treni possono attraversare il portale proprio come un portale del Nether.\nPosiziona semplicemente dei binari davanti al portale per collegare le tue linee tra le dimensioni!",
+  "create_dimension.ponder.tag.portal": "Portale",
+
+  "jer.dim.create_dimension:steamworks_realm": "Reame del Vapore",
+  "jer.dim.create_dimension.steamworks_realm": "Reame del Vapore",
+  "jer.dim.steamworks_realm": "Reame del Vapore"
+}

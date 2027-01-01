@@ -1,63 +1,78 @@
-CHANGELOG [Version: 1.0.3]
+ChangeLog
+# [NEW] [Version: 2.0.1]
 
-### BUGFIX
-- ClassNotFoundException
-- Emerald Gen
+Minecraft Version: 1.20.1, 1.21.1 ( NeoForge, Forge and Fabric )
+Date: Jan 1, 2027
 
-CHANGELOG [Version: 1.0.4]
+The Update will be live soon :- https://www.curseforge.com/minecraft/mc-mods/create-dimension-steamworks-realm
+checkout full changelogs with image on discord :- https://discord.gg/kb6BntpcYq
 
-Note:
-Before updating the mod, please make a backup of your world to prevent any potential data loss or compatibility issues.
+## Fixed
 
-# Fix
+- **Ores Missing in Steamworks Realm**: Fixed an issue where ores could fail to generate in some worlds or modpacks, ensuring vanilla and modded ores spawn reliably across every layer ([#17](https://github.com/Reggarfgod/Create-Dimension/issues/17)).
+- **Just Dire Things Ores Spawning Naturally**: Stopped special progression-only ores from *Just Dire Things* (Raw Primal Coal, Raw Blaze Ember, Raw Voidflame Coal, Raw Eclipse Ember, Ferricore, Blazegold, Celestigem, and Eclipse Alloy) from spawning naturally and taking over the stone layer.
+- **Wrong Ores Appearing in the Stone Layer**: Cleaned up ore spawning so ores from other dimensions (like The Aether, Undergarden, Deeper and Darker, Eternal Starlight, and *AllTheOres* "Other" ores) and ores belonging in the End, Nether, or Deepslate layers no longer mix into the stone layer by mistake.
+- **Create: New Age Ore Generation**: *Thorium Ore* and *Magnetite* from *Create: New Age* now generate properly in the Steamworks Realm across NeoForge, Forge, and Fabric.
+- **JEI World Gen Tab**: Fixed an issue where JEI's **World Gen** tab only showed Overworld spawns instead of also listing Steamworks Realm ore depths and drops.
 
-1. Trains can now travel through portals!
+## Added / Improved
 
-# Update
+- **Fabric 1.20.1 Support**: Create: Dimension is now available on **Minecraft 1.20.1 (Fabric)** alongside **1.20.1 (Forge)** and **1.21.1 (NeoForge)**.
+- **48 New Languages**: Added translations for 48 more languages (49 total), including Hindi, Kannada, Tamil, Arabic, Chinese (Simplified, Traditional & Hong Kong), French, German, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Turkish, Ukrainian, Vietnamese, and more.
+- **Easy Ore Filtering Configs**: Added two new options to `config/create_dimension/common.toml` so players and modpack makers can hide specific mods or ores (`blacklisted_ores`) and choose whether extra untagged modded ores should spawn (`include_untagged_ores`).
+- **Better Library & Welcome Popup**: Added **Better Library (`better_lib` 3.0.0+)** as a required dependency with an in-game welcome popup for Discord, bug reports, and updates. You can turn it off anytime using `enable_in_game_message` in the config.
+- **Updated Compatibility**: Updated loader and mod support across Forge `1.20.1`, Fabric `1.20.1`, and NeoForge `1.21.1` for smoother performance and fewer conflicts in modern modpacks.
 
-3. Updated portal textures for a fresh new look
-4. World performance has been slightly optimized
+> **Note:** Existing chunks in old worlds keep any blocks that were already generated. Explore new chunks or reset the Steamworks Realm dimension folder to see the updated ore generation.
 
-# Added
+------------------------------------------------------------------------------------------------------------
+# [OLD] [Version: 2.0.0]
 
-5. can set respawn
-6. added ponder
-7. increase the world height (640) to allow building taller structures
+Minecraft Version: 1.20.1, 1.21.1 ( NeoForge and Forge )
 
-# Balance
+The Update will be live soon :- https://www.curseforge.com/minecraft/mc-mods/create-dimension-steamworks-realm
+checkout full changelogs with image on discord :- https://discord.gg/kb6BntpcYq
 
-8. Changed Andesite portal block to Train CASING just from one side
+## Fixed
 
-CHANGELOG [Version: 2.0.0]
-
-### Fixed
 - Fixed world crashing and loading errors when creating or joining worlds.
 - Fixed trains not traveling through portals properly on Minecraft 1.21.1.
-- Fixed game startup issues and missing library errors on modern versions.
-- Fixed mod compatibility registration ordering issues between JEI and JER.
-- Clamped graph calculation bounds to prevent out-of-bounds rendering errors in JER's distribution graphs.
+- Fixed game startup issues and missing library errors on newer Minecraft versions.
+- Fixed compatibility timing issues between JEI and JER.
+- Fixed graph bounds errors in JER's ore distribution preview.
 
-### Added
-- **Craftable Igniter**: The Dimension Igniter now has its own crafting recipe and no longer requires trading with custom villagers.
-- **Modded Ore Support**: Ores added by other mods (copper, zinc, tin, silver, etc.) will now automatically generate in their matching dimension layers!
-- **Just Enough Resources (JER) & JEI World Gen Compatibility**:
-  - Full support for displaying **Steamworks Realm** ore generation in the **World Gen** recipe tab within Just Enough Items (JEI) via Just Enough Resources (JER).
-  - Dynamic discovery and visualization for all procedural ores across each dimension layer:
-    - **End Layer** ($Y = -63$ to $0$)
-    - **Nether Layer** ($Y = 1$ to $64$)
-    - **Deepslate Layer** ($Y = 65$ to $128$)
-    - **Stone & Andesite Layer** ($Y = 129$ to $255+$)
-  - Automatically incorporates modded ores discovered through `c:ores_in_ground/*`, `neoforge:ores_in_ground/*`, and `forge:ores_in_ground/*` tags.
-  - Accurate vein sizes, spawn frequencies (veins per chunk), and multipliers reflecting your active mod configuration (`GLOBAL_ORE_MULTIPLIER` and `GLOBAL_VEIN_SIZE_MULTIPLIER`).
-  - Added localization and tooltip labels for the dimension (`jer.dim.create_dimension:steamworks_realm`).
-- **New Config Options (`create_dimension/common.toml`)**:
-  - Customize ore spawn amounts and cluster spacing.
-  - Adjust vein sizes to make ore deposits smaller or larger.
-  - Change the height and thickness of each ground layer (Bedrock, End Stone, Netherrack, Deepslate, Stone, Andesite, Dirt, and Grass).
-  - Customize the exact Y-levels where each type of ore can be found.
+## Added / Improved
 
-### Changed
-- **Removed Dependency**: Removed dependency on `create:bettervillagers`—all features including the portal igniter are fully self-contained.
-- **Taller Dimension**: Increased the total world height to 704 blocks, giving you even more vertical space for massive Create mining rigs and train systems.
-- **Smarter & Smoother Ore Spawning**: Rebuilt the ore generation system from the ground up for better world performance and cleaner ore distribution.
-- **General Performance & Cleanup**: Streamlined mod files for faster loading times and better modpack compatibility.
+- **Craftable Portal Igniter**: The Dimension Igniter now has a crafting recipe and no longer requires trading with custom villagers.
+- **Modded Ore Support**: Ores added by other mods (like copper, zinc, tin, silver, and more) now generate in matching layers of the Steamworks Realm.
+- **JEI / JER World Gen Preview**: Shows Steamworks Realm ore spawn heights, vein sizes, and drops right inside JEI's **World Gen** tab across the End, Nether, Deepslate, and Stone/Andesite layers.
+- **Customizable Config Options**: Customize ore spawn rates, vein spacing, vein sizes, layer heights (Bedrock through Grass), and ore Y-levels in `config/create_dimension/common.toml`.
+- **Taller Dimension**: Increased total world height to 704 blocks for bigger Create mining rigs and train setups.
+- **Simpler Setup**: Removed the old `create:bettervillagers` requirement so everything works on its own.
+- **Smoother Ore Spawning & Cleanup**: Rebuilt ore generation and streamlined mod files for better performance and modpack compatibility.
+
+------------------------------------------------------------------------------------------------------------
+# [OLD] [Version: 1.0.4]
+
+Note: Before updating the mod, please make a backup of your world to prevent any potential data loss or compatibility issues.
+
+## Fixed
+
+- Trains can now travel through portals!
+
+## Added / Improved
+
+- Updated portal textures for a fresh new look.
+- Slightly improved world performance.
+- You can now set your respawn point in the dimension.
+- Added Ponder guides.
+- Increased world height to 640 blocks for taller builds.
+- Changed the Andesite portal frame block on one side to Train Casing.
+
+------------------------------------------------------------------------------------------------------------
+# [OLD] [Version: 1.0.3]
+
+## Fixed
+
+- Fixed a startup crash caused by a missing class error.
+- Fixed Emerald ore generation.

@@ -19,6 +19,7 @@ public class ModConfig {
         public final ForgeConfigSpec.ConfigValue<String> DIMENSION_BIOME;
         public final ForgeConfigSpec.BooleanValue GENERATE_LAKES;
         public final ForgeConfigSpec.BooleanValue GENERATE_FEATURES;
+        public final ForgeConfigSpec.BooleanValue ENABLE_IN_GAME_MESSAGE;
         public final ForgeConfigSpec.ConfigValue<List<? extends String>> FLAT_LAYERS;
 
         // Individual Layer Heights
@@ -35,6 +36,8 @@ public class ModConfig {
         public final ForgeConfigSpec.DoubleValue CHUNK_SPAWN_CHANCE;
         public final ForgeConfigSpec.DoubleValue GLOBAL_ORE_MULTIPLIER;
         public final ForgeConfigSpec.DoubleValue GLOBAL_VEIN_SIZE_MULTIPLIER;
+        public final ForgeConfigSpec.BooleanValue INCLUDE_UNTAGGED_ORES;
+        public final ForgeConfigSpec.ConfigValue<List<? extends String>> BLACKLISTED_ORES;
 
         // Layer Ore Boundaries
         public final ForgeConfigSpec.IntValue END_MIN_Y;
@@ -61,6 +64,10 @@ public class ModConfig {
             GENERATE_FEATURES = builder
                     .comment("Whether to generate features (ores, structures, etc.) in the flat dimension.")
                     .define("features", true);
+
+            ENABLE_IN_GAME_MESSAGE = builder
+                    .comment("Whether to show the Create: Dimension welcome popup in Better Lib.")
+                    .define("enable_in_game_message", true);
 
             FLAT_LAYERS = builder
                     .comment("List of flat world layers formatted as 'block_id, height'.",
@@ -134,6 +141,20 @@ public class ModConfig {
             GLOBAL_VEIN_SIZE_MULTIPLIER = builder
                     .comment("Multiplier for vein size (number of ore blocks per cluster).")
                     .defineInRange("global_vein_size_multiplier", 0.9D, 0.0D, 64.0D);
+
+            INCLUDE_UNTAGGED_ORES = builder
+                    .comment("When false (default), only ores explicitly tagged in ores_in_ground/{stone,deepslate,netherrack,end_stone}",
+                             "(plus vanilla and Create zinc fallbacks) are generated.",
+                             "This prevents non-worldgen or dimension-specific ores that only appear in #c:ores/#forge:ores from flooding the Stone layer.")
+                    .define("include_untagged_ores", false);
+
+            BLACKLISTED_ORES = builder
+                    .comment("Mod namespaces (e.g. 'justdirethings') or full block IDs (e.g. 'modid:some_ore') to exclude from Steamworks Realm generation and JEI/JER.")
+                    .defineListAllowEmpty(
+                            List.of("blacklisted_ores"),
+                            () -> List.of("justdirethings"),
+                            obj -> obj instanceof String str && !str.isBlank()
+                    );
 
             builder.push("layer_boundaries");
             builder.comment("Y-level boundaries for each ore generation layer");

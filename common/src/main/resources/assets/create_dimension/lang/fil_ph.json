@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Kaharian ng Singaw",
+  "item.create_dimension.steamworks_realm": "Panindi ng Portal ng Kaharian ng Singaw",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Gamitin ang paninding ito sa isang kuwadro ng portal na gawa sa pambalot ng tren upang magbukas ng lagusan patungo sa Kaharian ng Singaw.\n§7Gawin gamit ang Andesite Alloy at Flint.",
+
+  "create_dimension.ponder.train_portal.header": "Paggawa at Pagsindi ng Portal ng Kaharian ng Singaw",
+  "create_dimension.ponder.train_portal.text_1": "Gumawa ng 2x3 na kuwadro gamit ang pambalot ng tren",
+  "create_dimension.ponder.train_portal.text_2": "at sindihan ito gamit ang Panindi ng Kaharian ng Singaw upang buksan ang portal.",
+  "create_dimension.ponder.train_portal.text_3": "§7Maaaring dumaan ang mga tren sa portal tulad ng Nether Portal.\nMaglagay lang ng riles direkta sa harap ng portal upang pagdugtungin ang iyong mga linya sa iba't ibang dimensyon!",
+  "create_dimension.ponder.tag.portal": "Portal",
+
+  "jer.dim.create_dimension:steamworks_realm": "Kaharian ng Singaw",
+  "jer.dim.create_dimension.steamworks_realm": "Kaharian ng Singaw",
+  "jer.dim.steamworks_realm": "Kaharian ng Singaw"
+}

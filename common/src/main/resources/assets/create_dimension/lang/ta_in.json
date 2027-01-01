@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "நீராவி உலகம்",
+  "item.create_dimension.steamworks_realm": "நீராவி உலக போர்ட்டல் தீப்பற்ற வைப்பான்",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "நீராவி உலகத்திற்கான வாயிலைத் திறக்க ரயில் உறை போர்ட்டல் சட்டத்தில் இந்த தீப்பற்ற வைப்பானைப் பயன்படுத்தவும்.\n§7ஆண்டிசைட் உலோகக்கலவை மற்றும் தீக்கல்லால் உருவாக்கவும்.",
+
+  "create_dimension.ponder.train_portal.header": "நீராவி உலக போர்ட்டலை உருவாக்குதல் மற்றும் பற்ற வைத்தல்",
+  "create_dimension.ponder.train_portal.text_1": "ரயில் உறைகளைப் பயன்படுத்தி 2x3 சட்டத்தை உருவாக்கவும்",
+  "create_dimension.ponder.train_portal.text_2": "போர்ட்டலைத் திறக்க நீராவி உலக தீப்பற்ற வைப்பானால் பற்ற வைக்கவும்.",
+  "create_dimension.ponder.train_portal.text_3": "§7நெதர் போர்ட்டலைப் போலவே ரயில்கள் இந்த போர்ட்டல் வழியாகச் செல்லலாம்.\nபரிமாணங்களுக்கு இடையே உங்கள் தண்டவாளங்களை இணைக்க போர்ட்டலின் முன் நேராக தண்டவாளங்களை அமைத்தால் போதும்!",
+  "create_dimension.ponder.tag.portal": "போர்ட்டல்",
+
+  "jer.dim.create_dimension:steamworks_realm": "நீராவி உலகம்",
+  "jer.dim.create_dimension.steamworks_realm": "நீராவி உலகம்",
+  "jer.dim.steamworks_realm": "நீராவி உலகம்"
+}

@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Reino do Vapor",
+  "item.create_dimension.steamworks_realm": "Acendedor do Portal do Reino do Vapor",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Use este acendedor em uma moldura de portal feita de revestimento de trem para abrir uma passagem para o Reino do Vapor.\n§7Feito com liga de andesito e pederneira.",
+
+  "create_dimension.ponder.train_portal.header": "Criando e acendendo um portal do Reino do Vapor",
+  "create_dimension.ponder.train_portal.text_1": "Construa uma moldura 2x3 usando revestimentos de trem",
+  "create_dimension.ponder.train_portal.text_2": "e acenda-a com o acendedor do Reino do Vapor para abrir o portal.",
+  "create_dimension.ponder.train_portal.text_3": "§7Os trens podem atravessar o portal exatamente como um portal do Nether.\nBasta colocar trilhos diretamente em frente ao portal para conectar suas linhas entre dimensões!",
+  "create_dimension.ponder.tag.portal": "Portal",
+
+  "jer.dim.create_dimension:steamworks_realm": "Reino do Vapor",
+  "jer.dim.create_dimension.steamworks_realm": "Reino do Vapor",
+  "jer.dim.steamworks_realm": "Reino do Vapor"
+}

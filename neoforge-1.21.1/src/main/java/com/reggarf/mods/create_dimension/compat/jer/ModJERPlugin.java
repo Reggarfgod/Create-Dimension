@@ -1,5 +1,6 @@
 package com.reggarf.mods.create_dimension.compat.jer;
 
+import com.reggarf.mods.create_dimension.CreateDimensionMod;
 import com.reggarf.mods.create_dimension.config.ModConfig;
 import com.simibubi.create.AllBlocks;
 import com.simibubi.create.AllItems;
@@ -23,11 +24,9 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.neoforged.fml.ModList;
 
 import java.util.*;
 
@@ -38,6 +37,7 @@ public class ModJERPlugin implements IJERPlugin {
             Registries.DIMENSION,
             ResourceLocation.fromNamespaceAndPath("create_dimension", "steamworks_realm")
     );
+    public static final String STEAMWORKS_DIMENSION_NAME = STEAMWORKS_REALM.location().toString();
 
     // Tags matching LayeredOreFeature
     private static final TagKey<Block> C_ORES_STONE = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("c", "ores_in_ground/stone"));
@@ -50,57 +50,113 @@ public class ModJERPlugin implements IJERPlugin {
     private static final TagKey<Block> NEOFORGE_ORES_NETHERRACK = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("neoforge", "ores_in_ground/netherrack"));
     private static final TagKey<Block> NEOFORGE_ORES_END_STONE = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("neoforge", "ores_in_ground/end_stone"));
 
+    private static final TagKey<Block> FORGE_ORES_STONE = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("forge", "ores_in_ground/stone"));
+    private static final TagKey<Block> FORGE_ORES_DEEPSLATE = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("forge", "ores_in_ground/deepslate"));
+    private static final TagKey<Block> FORGE_ORES_NETHERRACK = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("forge", "ores_in_ground/netherrack"));
+    private static final TagKey<Block> FORGE_ORES_END_STONE = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("forge", "ores_in_ground/end_stone"));
+
     private static final TagKey<Block> C_ORES_ALL = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("c", "ores"));
     private static final TagKey<Block> NEOFORGE_ORES_ALL = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("neoforge", "ores"));
-
-    private static boolean registered = false;
+    private static final TagKey<Block> FORGE_ORES_ALL = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("forge", "ores"));
+    private static final Set<String> DEFAULT_BLACKLISTED_ORES = Set.of("justdirethings");
 
     @Override
     public void receive(IJERAPI jerApi) {
         registerOres(jerApi.getWorldGenRegistry());
     }
 
+    public static boolean hasRegisteredEntries() {
+        List<WorldGenEntry> existing = WorldGenRegistry.getInstance().getWorldGen();
+        if (existing == null || existing.isEmpty()) return false;
+        for (WorldGenEntry entry : existing) {
+            if (entry != null && entry.getRestriction() != null
+                    && STEAMWORKS_DIMENSION_NAME.equals(entry.getRestriction().getDimensionRestriction())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     public static synchronized void registerOres(IWorldGenRegistry iRegistry) {
-        if (registered) return;
-        registered = true;
+        if (hasRegisteredEntries()) return;
+
+        List<WorldGenEntry> entries = buildEntries();
+        for (WorldGenEntry entry : entries) {
+            WorldGenRegistry.getInstance().registerEntry(entry);
+        }
+        CreateDimensionMod.LOGGER.info("Registered {} Steamworks Realm ore distributions to JER", entries.size());
+    }
+
+    public static List<WorldGenEntry> buildEntries() {
+        List<WorldGenEntry> entries = new ArrayList<>();
+        boolean configLoaded = ModConfig.SPEC.isLoaded();
+
+        float globalOreMultiplier = configLoaded ? ModConfig.COMMON.GLOBAL_ORE_MULTIPLIER.get().floatValue() : 0.8f;
+        float globalVeinSizeMultiplier = configLoaded ? ModConfig.COMMON.GLOBAL_VEIN_SIZE_MULTIPLIER.get().floatValue() : 0.9f;
+        float chunkSpawnChance = configLoaded ? ModConfig.COMMON.CHUNK_SPAWN_CHANCE.get().floatValue() : 0.75f;
+        if (chunkSpawnChance <= 0.0f || globalOreMultiplier <= 0.0f || globalVeinSizeMultiplier <= 0.0f) {
+            return entries;
+        }
 
         Restriction dimRestriction = new Restriction(new DimensionRestriction(STEAMWORKS_REALM));
 
-        int stoneMin = ModConfig.SPEC.isLoaded() ? ModConfig.COMMON.STONE_MIN_Y.get() : 129;
-        int stoneMax = Math.min(255, ModConfig.SPEC.isLoaded() ? ModConfig.COMMON.STONE_MAX_Y.get() : 287);
-        int deepslateMin = ModConfig.SPEC.isLoaded() ? ModConfig.COMMON.DEEPSLATE_MIN_Y.get() : 65;
-        int deepslateMax = ModConfig.SPEC.isLoaded() ? ModConfig.COMMON.DEEPSLATE_MAX_Y.get() : 128;
-        int netherMin = ModConfig.SPEC.isLoaded() ? ModConfig.COMMON.NETHER_MIN_Y.get() : 1;
-        int netherMax = ModConfig.SPEC.isLoaded() ? ModConfig.COMMON.NETHER_MAX_Y.get() : 64;
-        int endMin = ModConfig.SPEC.isLoaded() ? ModConfig.COMMON.END_MIN_Y.get() : -63;
-        int endMax = ModConfig.SPEC.isLoaded() ? ModConfig.COMMON.END_MAX_Y.get() : 0;
+        int endMin = Math.max(-64, configLoaded ? ModConfig.COMMON.END_MIN_Y.get() : -63);
+        int endMax = Math.min(255, configLoaded ? ModConfig.COMMON.END_MAX_Y.get() : 0);
+        int netherMin = Math.max(-64, configLoaded ? ModConfig.COMMON.NETHER_MIN_Y.get() : 1);
+        int netherMax = Math.min(255, configLoaded ? ModConfig.COMMON.NETHER_MAX_Y.get() : 64);
+        int deepslateMin = Math.max(-64, configLoaded ? ModConfig.COMMON.DEEPSLATE_MIN_Y.get() : 65);
+        int deepslateMax = Math.min(255, configLoaded ? ModConfig.COMMON.DEEPSLATE_MAX_Y.get() : 128);
+        int stoneMin = Math.max(-64, configLoaded ? ModConfig.COMMON.STONE_MIN_Y.get() : 129);
+        int stoneMax = Math.min(255, configLoaded ? ModConfig.COMMON.STONE_MAX_Y.get() : 287);
 
-        float globalOreMultiplier = ModConfig.SPEC.isLoaded() ? ModConfig.COMMON.GLOBAL_ORE_MULTIPLIER.get().floatValue() : 0.8f;
-        float globalVeinSizeMultiplier = ModConfig.SPEC.isLoaded() ? ModConfig.COMMON.GLOBAL_VEIN_SIZE_MULTIPLIER.get().floatValue() : 0.9f;
+        boolean includeUntagged = configLoaded && ModConfig.COMMON.INCLUDE_UNTAGGED_ORES.get();
+        Set<String> blacklist = loadBlacklist(configLoaded);
+        Set<Block> groundTagged = new HashSet<>();
 
-        // 1. END LAYER ORES
-        for (OreInfo ore : collectEndOres()) {
-            registerConfiguredOre(iRegistry, dimRestriction, ore, endMin, endMax, globalVeinSizeMultiplier, globalOreMultiplier);
+        List<OreInfo> endOres = collectGroundLayerOres(List.of(C_ORES_END_STONE, NEOFORGE_ORES_END_STONE, FORGE_ORES_END_STONE), groundTagged, blacklist);
+        List<OreInfo> netherOres = collectGroundLayerOres(List.of(C_ORES_NETHERRACK, NEOFORGE_ORES_NETHERRACK, FORGE_ORES_NETHERRACK), groundTagged, blacklist);
+        List<OreInfo> deepslateOres = collectGroundLayerOres(List.of(C_ORES_DEEPSLATE, NEOFORGE_ORES_DEEPSLATE, FORGE_ORES_DEEPSLATE), groundTagged, blacklist);
+        List<OreInfo> stoneOres = collectGroundLayerOres(List.of(C_ORES_STONE, NEOFORGE_ORES_STONE, FORGE_ORES_STONE), groundTagged, blacklist);
+
+        if (includeUntagged) {
+            appendUntaggedOres(endOres, groundTagged, blacklist, "end");
+            appendUntaggedOres(netherOres, groundTagged, blacklist, "nether");
+            appendUntaggedOres(deepslateOres, groundTagged, blacklist, "deepslate");
+            appendUntaggedOres(stoneOres, groundTagged, blacklist, "stone");
         }
 
-        // 2. NETHER LAYER ORES
-        for (OreInfo ore : collectNetherOres()) {
-            registerConfiguredOre(iRegistry, dimRestriction, ore, netherMin, netherMax, globalVeinSizeMultiplier, globalOreMultiplier);
-        }
+        addNetherFallbacks(netherOres, groundTagged);
+        addDeepslateFallbacks(deepslateOres, groundTagged);
+        addStoneFallbacks(stoneOres, groundTagged, blacklist);
 
-        // 3. DEEPSLATE LAYER ORES
-        for (OreInfo ore : collectDeepslateOres()) {
-            registerConfiguredOre(iRegistry, dimRestriction, ore, deepslateMin, deepslateMax, globalVeinSizeMultiplier, globalOreMultiplier);
-        }
+        addLayerEntries(entries, dimRestriction, endOres, endMin, endMax, globalVeinSizeMultiplier, globalOreMultiplier);
+        addLayerEntries(entries, dimRestriction, netherOres, netherMin, netherMax, globalVeinSizeMultiplier, globalOreMultiplier);
+        addLayerEntries(entries, dimRestriction, deepslateOres, deepslateMin, deepslateMax, globalVeinSizeMultiplier, globalOreMultiplier);
+        addLayerEntries(entries, dimRestriction, stoneOres, stoneMin, stoneMax, globalVeinSizeMultiplier, globalOreMultiplier);
 
-        // 4. STONE & ANDESITE LAYER ORES
-        for (OreInfo ore : collectStoneOres()) {
-            registerConfiguredOre(iRegistry, dimRestriction, ore, stoneMin, stoneMax, globalVeinSizeMultiplier, globalOreMultiplier);
+        CreateDimensionMod.LOGGER.info("Built {} Steamworks Realm ore distributions for JEI/JER", entries.size());
+        return entries;
+    }
+
+    private static void addLayerEntries(
+            List<WorldGenEntry> out,
+            Restriction restriction,
+            List<OreInfo> ores,
+            int minY,
+            int maxY,
+            float veinSizeMultiplier,
+            float oreMultiplier
+    ) {
+        if (maxY < minY) return;
+        for (OreInfo ore : ores) {
+            WorldGenEntry entry = createEntry(restriction, ore, minY, maxY, veinSizeMultiplier, oreMultiplier);
+            if (entry != null) {
+                out.add(entry);
+            }
         }
     }
 
-    private static void registerConfiguredOre(
-            IWorldGenRegistry iRegistry,
+    private static WorldGenEntry createEntry(
             Restriction restriction,
             OreInfo ore,
             int minY,
@@ -108,52 +164,58 @@ public class ModJERPlugin implements IJERPlugin {
             float veinSizeMultiplier,
             float oreMultiplier
     ) {
+        if (ore.block == null) return null;
+        ItemStack oreStack = new ItemStack(ore.block);
+        if (oreStack.isEmpty()) return null;
+
         int finalVeinSize = Math.max(1, Math.round(ore.veinSize * veinSizeMultiplier));
         int finalVeinsPerChunk = Math.max(1, Math.round(ore.veinsPerChunk * oreMultiplier));
-
         LootDrop drop = ore.drop != null ? ore.drop : getDefaultDrop(ore.block);
-        registerOre(iRegistry, restriction, ore.block, null, finalVeinSize, finalVeinsPerChunk, minY, maxY, drop);
+        DistributionSquare dist = new DistributionSquare(finalVeinSize, finalVeinsPerChunk, minY, maxY);
+
+        return new WorldGenEntry(oreStack, dist, restriction, false, new LootDrop[]{drop});
     }
 
-    private static List<OreInfo> collectEndOres() {
-        Set<Block> seen = new HashSet<>();
+    private static Set<String> loadBlacklist(boolean configLoaded) {
+        if (!configLoaded) return DEFAULT_BLACKLISTED_ORES;
+        Set<String> result = new HashSet<>();
+        for (String entry : ModConfig.COMMON.BLACKLISTED_ORES.get()) {
+            if (entry != null && !entry.isBlank()) {
+                result.add(entry.trim().toLowerCase(Locale.ROOT));
+            }
+        }
+        return result;
+    }
+
+    private static boolean isBlacklisted(Block block, Set<String> blacklist) {
+        if (blacklist.isEmpty()) return false;
+        ResourceLocation id = BuiltInRegistries.BLOCK.getKey(block);
+        return blacklist.contains(id.getNamespace().toLowerCase(Locale.ROOT))
+                || blacklist.contains(id.toString().toLowerCase(Locale.ROOT));
+    }
+
+    private static List<OreInfo> collectGroundLayerOres(List<TagKey<Block>> tags, Set<Block> seenAcrossLayers, Set<String> blacklist) {
+        Set<Block> layerSeen = new HashSet<>();
         List<OreInfo> configs = new ArrayList<>();
-
-        collectOresFromTag(C_ORES_END_STONE, seen, configs);
-        collectOresFromTag(NEOFORGE_ORES_END_STONE, seen, configs);
-        collectOresFromGeneralTag(C_ORES_ALL, seen, configs, "end");
-        collectOresFromGeneralTag(NEOFORGE_ORES_ALL, seen, configs, "end");
-
+        for (TagKey<Block> tagKey : tags) {
+            collectOresFromTag(tagKey, layerSeen, seenAcrossLayers, blacklist, configs);
+        }
         return configs;
     }
 
-    private static List<OreInfo> collectNetherOres() {
-        Set<Block> seen = new HashSet<>();
-        List<OreInfo> configs = new ArrayList<>();
+    private static void appendUntaggedOres(List<OreInfo> configs, Set<Block> seenAcrossLayers, Set<String> blacklist, String layerType) {
+        collectOresFromGeneralTag(C_ORES_ALL, seenAcrossLayers, blacklist, configs, layerType);
+        collectOresFromGeneralTag(NEOFORGE_ORES_ALL, seenAcrossLayers, blacklist, configs, layerType);
+        collectOresFromGeneralTag(FORGE_ORES_ALL, seenAcrossLayers, blacklist, configs, layerType);
+    }
 
-        collectOresFromTag(C_ORES_NETHERRACK, seen, configs);
-        collectOresFromTag(NEOFORGE_ORES_NETHERRACK, seen, configs);
-        collectOresFromGeneralTag(C_ORES_ALL, seen, configs, "nether");
-        collectOresFromGeneralTag(NEOFORGE_ORES_ALL, seen, configs, "nether");
-
-        // Fallbacks
+    private static void addNetherFallbacks(List<OreInfo> configs, Set<Block> seen) {
         addFallbackOre(Blocks.NETHER_QUARTZ_ORE, 7, 2.5f, new LootDrop(new ItemStack(Items.QUARTZ), 1, 1, Conditional.affectedByFortune), seen, configs);
         addFallbackOre(Blocks.NETHER_GOLD_ORE, 5, 1.5f, new LootDrop(new ItemStack(Items.GOLD_NUGGET), 2, 6, Conditional.affectedByFortune), seen, configs);
         addFallbackOre(Blocks.ANCIENT_DEBRIS, 3, 0.3f, new LootDrop(new ItemStack(Items.ANCIENT_DEBRIS), 1, 1), seen, configs);
-
-        return configs;
     }
 
-    private static List<OreInfo> collectDeepslateOres() {
-        Set<Block> seen = new HashSet<>();
-        List<OreInfo> configs = new ArrayList<>();
-
-        collectOresFromTag(C_ORES_DEEPSLATE, seen, configs);
-        collectOresFromTag(NEOFORGE_ORES_DEEPSLATE, seen, configs);
-        collectOresFromGeneralTag(C_ORES_ALL, seen, configs, "deepslate");
-        collectOresFromGeneralTag(NEOFORGE_ORES_ALL, seen, configs, "deepslate");
-
-        // Fallbacks
+    private static void addDeepslateFallbacks(List<OreInfo> configs, Set<Block> seen) {
         addFallbackOre(Blocks.DEEPSLATE_COAL_ORE, 8, 2.0f, new LootDrop(new ItemStack(Items.COAL), 1, 1, Conditional.affectedByFortune), seen, configs);
         addFallbackOre(Blocks.DEEPSLATE_IRON_ORE, 6, 2.0f, new LootDrop(new ItemStack(Items.RAW_IRON), 1, 1, Conditional.affectedByFortune), seen, configs);
         addFallbackOre(Blocks.DEEPSLATE_COPPER_ORE, 7, 1.8f, new LootDrop(new ItemStack(Items.RAW_COPPER), 2, 5, Conditional.affectedByFortune), seen, configs);
@@ -166,20 +228,9 @@ public class ModJERPlugin implements IJERPlugin {
         if (AllBlocks.DEEPSLATE_ZINC_ORE != null && AllBlocks.DEEPSLATE_ZINC_ORE.get() != null) {
             addFallbackOre(AllBlocks.DEEPSLATE_ZINC_ORE.get(), 6, 1.8f, new LootDrop(AllItems.RAW_ZINC.asStack(), 1, 1, Conditional.affectedByFortune), seen, configs);
         }
-
-        return configs;
     }
 
-    private static List<OreInfo> collectStoneOres() {
-        Set<Block> seen = new HashSet<>();
-        List<OreInfo> configs = new ArrayList<>();
-
-        collectOresFromTag(C_ORES_STONE, seen, configs);
-        collectOresFromTag(NEOFORGE_ORES_STONE, seen, configs);
-        collectOresFromGeneralTag(C_ORES_ALL, seen, configs, "stone");
-        collectOresFromGeneralTag(NEOFORGE_ORES_ALL, seen, configs, "stone");
-
-        // Fallbacks
+    private static void addStoneFallbacks(List<OreInfo> configs, Set<Block> seen, Set<String> blacklist) {
         addFallbackOre(Blocks.COAL_ORE, 8, 2.5f, new LootDrop(new ItemStack(Items.COAL), 1, 1, Conditional.affectedByFortune), seen, configs);
         addFallbackOre(Blocks.IRON_ORE, 6, 2.2f, new LootDrop(new ItemStack(Items.RAW_IRON), 1, 1, Conditional.affectedByFortune), seen, configs);
         addFallbackOre(Blocks.COPPER_ORE, 7, 2.0f, new LootDrop(new ItemStack(Items.RAW_COPPER), 2, 5, Conditional.affectedByFortune), seen, configs);
@@ -193,28 +244,65 @@ public class ModJERPlugin implements IJERPlugin {
             addFallbackOre(AllBlocks.ZINC_ORE.get(), 6, 2.0f, new LootDrop(AllItems.RAW_ZINC.asStack(), 1, 1, Conditional.affectedByFortune), seen, configs);
         }
 
-        return configs;
+        // Create: New Age (does not tag thorium_ore or magnetite_block in #c:ores / ores_in_ground)
+        addOptionalModOre(
+                ResourceLocation.fromNamespaceAndPath("create_new_age", "thorium_ore"),
+                ResourceLocation.fromNamespaceAndPath("create_new_age", "thorium"),
+                6, 1.0f, Conditional.affectedByFortune, seen, blacklist, configs
+        );
+        addOptionalModOre(
+                ResourceLocation.fromNamespaceAndPath("create_new_age", "magnetite_block"),
+                ResourceLocation.fromNamespaceAndPath("create_new_age", "magnetite_block"),
+                4, 2.0f, null, seen, blacklist, configs
+        );
     }
 
-    private static void collectOresFromTag(TagKey<Block> tagKey, Set<Block> seen, List<OreInfo> configs) {
+    private static void addOptionalModOre(
+            ResourceLocation blockId,
+            ResourceLocation dropItemId,
+            int veinSize,
+            float veinsPerChunk,
+            Conditional conditional,
+            Set<Block> seen,
+            Set<String> blacklist,
+            List<OreInfo> configs
+    ) {
+        BuiltInRegistries.BLOCK.getOptional(blockId).ifPresent(block -> {
+            if (block == Blocks.AIR || block.defaultBlockState().isAir() || seen.contains(block) || isBlacklisted(block, blacklist)) return;
+            ItemStack dropStack = BuiltInRegistries.ITEM.getOptional(dropItemId)
+                    .map(ItemStack::new)
+                    .filter(s -> !s.isEmpty())
+                    .orElseGet(() -> new ItemStack(block.asItem()));
+            LootDrop drop = conditional != null
+                    ? new LootDrop(dropStack, 1, 1, conditional)
+                    : new LootDrop(dropStack, 1, 1);
+            seen.add(block);
+            configs.add(new OreInfo(block, veinSize, veinsPerChunk, drop));
+        });
+    }
+
+    private static void collectOresFromTag(TagKey<Block> tagKey, Set<Block> layerSeen, Set<Block> seenAcrossLayers, Set<String> blacklist, List<OreInfo> configs) {
         Optional<HolderSet.Named<Block>> optionalHolderSet = BuiltInRegistries.BLOCK.getTag(tagKey);
         if (optionalHolderSet.isEmpty()) return;
 
         for (Holder<Block> holder : optionalHolderSet.get()) {
+            if (!holder.isBound()) continue;
             Block block = holder.value();
-            if (block == null || block == Blocks.AIR || seen.contains(block)) continue;
-            seen.add(block);
+            if (block == null || block == Blocks.AIR || block.defaultBlockState().isAir() || layerSeen.contains(block) || isBlacklisted(block, blacklist)) continue;
+            layerSeen.add(block);
+            seenAcrossLayers.add(block);
             configs.add(createOreInfo(block));
         }
     }
 
-    private static void collectOresFromGeneralTag(TagKey<Block> tagKey, Set<Block> seen, List<OreInfo> configs, String layerType) {
+    private static void collectOresFromGeneralTag(TagKey<Block> tagKey, Set<Block> seen, Set<String> blacklist, List<OreInfo> configs, String layerType) {
         Optional<HolderSet.Named<Block>> optionalHolderSet = BuiltInRegistries.BLOCK.getTag(tagKey);
         if (optionalHolderSet.isEmpty()) return;
 
         for (Holder<Block> holder : optionalHolderSet.get()) {
+            if (!holder.isBound()) continue;
             Block block = holder.value();
-            if (block == null || block == Blocks.AIR || seen.contains(block)) continue;
+            if (block == null || block == Blocks.AIR || block.defaultBlockState().isAir() || seen.contains(block) || isBlacklisted(block, blacklist)) continue;
 
             String path = BuiltInRegistries.BLOCK.getKey(block).getPath().toLowerCase(Locale.ROOT);
 
@@ -309,44 +397,6 @@ public class ModJERPlugin implements IJERPlugin {
         if (block != null && !seen.contains(block)) {
             seen.add(block);
             configs.add(new OreInfo(block, veinSize, veinsPerChunk, drop));
-        }
-    }
-
-    private static void registerOre(
-            IWorldGenRegistry iRegistry,
-            Restriction restriction,
-            ItemLike oreBlock,
-            ItemLike deepslateBlock,
-            int veinSize,
-            int veinsPerChunk,
-            int minY,
-            int maxY,
-            LootDrop drop
-    ) {
-        if (oreBlock == null) return;
-        ItemStack oreStack = new ItemStack(oreBlock);
-        if (oreStack.isEmpty()) return;
-
-        ItemStack deepslateStack = deepslateBlock != null ? new ItemStack(deepslateBlock) : ItemStack.EMPTY;
-        DistributionSquare dist = new DistributionSquare(veinSize, veinsPerChunk, minY, maxY);
-
-        if (iRegistry != null) {
-            if (!deepslateStack.isEmpty()) {
-                iRegistry.register(oreStack, deepslateStack, dist, restriction, drop);
-            } else {
-                iRegistry.register(oreStack, dist, restriction, drop);
-            }
-        }
-
-        try {
-            WorldGenEntry entry;
-            if (!deepslateStack.isEmpty()) {
-                entry = new WorldGenEntry(oreStack, deepslateStack, dist, restriction, false, new LootDrop[]{drop});
-            } else {
-                entry = new WorldGenEntry(oreStack, dist, restriction, false, new LootDrop[]{drop});
-            }
-            WorldGenRegistry.getInstance().registerEntry(entry);
-        } catch (Throwable ignored) {
         }
     }
 

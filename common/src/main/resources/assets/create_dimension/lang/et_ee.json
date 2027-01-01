@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Aururiik",
+  "item.create_dimension.steamworks_realm": "Aururiigi portaalisüütaja",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Kasuta seda süütajat rongikorpustest portaaliraamil, et avada värav Aururiiki.\n§7Valmistatakse andesiidisulamist ja tulekivist.",
+
+  "create_dimension.ponder.train_portal.header": "Aururiigi portaali loomine ja süütamine",
+  "create_dimension.ponder.train_portal.text_1": "Ehita rongikorpustest 2x3 raam",
+  "create_dimension.ponder.train_portal.text_2": "ja süüta see Aururiigi süütajaga, et portaal avada.",
+  "create_dimension.ponder.train_portal.text_3": "§7Rongid saavad portaalist läbi sõita täpselt nagu Netheri portaalist.\nAseta lihtsalt rööpad otse portaali ette, et ühendada oma raudteed mõõtmete vahel!",
+  "create_dimension.ponder.tag.portal": "Portaal",
+
+  "jer.dim.create_dimension:steamworks_realm": "Aururiik",
+  "jer.dim.create_dimension.steamworks_realm": "Aururiik",
+  "jer.dim.steamworks_realm": "Aururiik"
+}

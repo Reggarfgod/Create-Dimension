@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Паравое царства",
+  "item.create_dimension.steamworks_realm": "Запальнічка партала ў Паравое царства",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Выкарыстоўвайце гэтую запальнічку на рамцы партала з чыгуначнага корпуса, каб адкрыць праход у Паравое царства.\n§7Ствараецца з андэзітавага сплаву і крэменю.",
+
+  "create_dimension.ponder.train_portal.header": "Стварэнне і запальванне партала ў Паравое царства",
+  "create_dimension.ponder.train_portal.text_1": "Пабудуйце рамку 2x3 з чыгуначных карпусоў",
+  "create_dimension.ponder.train_portal.text_2": "і запаліце яе запальнічкай Паравога царства, каб адкрыць партал.",
+  "create_dimension.ponder.train_portal.text_3": "§7Цягнікі могуць праходзіць праз партал гэтак жа, як праз партал у Нэзэр.\nПроста пракладзіце рэйкі проста перад парталам, каб злучыць свае шляхі паміж вымярэннямі!",
+  "create_dimension.ponder.tag.portal": "Партал",
+
+  "jer.dim.create_dimension:steamworks_realm": "Паравое царства",
+  "jer.dim.create_dimension.steamworks_realm": "Паравое царства",
+  "jer.dim.steamworks_realm": "Паравое царства"
+}

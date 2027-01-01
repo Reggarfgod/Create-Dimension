@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "قلمرو بخار",
+  "item.create_dimension.steamworks_realm": "آتش‌زنه درگاه قلمرو بخار",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "از این آتش‌زنه روی قاب درگاه ساخته‌شده با پوشش قطار استفاده کنید تا دروازه‌ای به قلمرو بخار باز شود.\n§7با آلیاژ آندزیت و سنگ چخماق ساخته می‌شود.",
+
+  "create_dimension.ponder.train_portal.header": "ساخت و روشن کردن درگاه قلمرو بخار",
+  "create_dimension.ponder.train_portal.text_1": "یک قاب 2x3 با پوشش قطار بسازید",
+  "create_dimension.ponder.train_portal.text_2": "و با آتش‌زنه قلمرو بخار آن را روشن کنید تا درگاه باز شود.",
+  "create_dimension.ponder.train_portal.text_3": "§7قطارها دقیقاً مانند درگاه ندر می‌توانند از این درگاه عبور کنند.\nکافی است ریل‌ها را مستقیم جلوی درگاه قرار دهید تا خطوط شما بین بُعدها متصل شوند!",
+  "create_dimension.ponder.tag.portal": "درگاه",
+
+  "jer.dim.create_dimension:steamworks_realm": "قلمرو بخار",
+  "jer.dim.create_dimension.steamworks_realm": "قلمرو بخار",
+  "jer.dim.steamworks_realm": "قلمرو بخار"
+}

@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Tvaika valstība",
+  "item.create_dimension.steamworks_realm": "Tvaika valstības portāla aizdedzinātājs",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Izmanto šo aizdedzinātāju uz vilciena korpusa portāla rāmja, lai atvērtu eju uz Tvaika valstību.\n§7Izgatavo no andezīta sakausējuma un krama.",
+
+  "create_dimension.ponder.train_portal.header": "Tvaika valstības portāla izveide un aizdedzināšana",
+  "create_dimension.ponder.train_portal.text_1": "Uzbūvē 2x3 rāmi no vilciena korpusiem",
+  "create_dimension.ponder.train_portal.text_2": "un aizdedzini to ar Tvaika valstības aizdedzinātāju, lai atvērtu portālu.",
+  "create_dimension.ponder.train_portal.text_3": "§7Vilcieni var izbraukt cauri portālam tāpat kā cauri Nether portālam.\nVienkārši novieto sliedes tieši portāla priekšā, lai savienotu dzelzceļus starp dimensijām!",
+  "create_dimension.ponder.tag.portal": "Portāls",
+
+  "jer.dim.create_dimension:steamworks_realm": "Tvaika valstība",
+  "jer.dim.create_dimension.steamworks_realm": "Tvaika valstība",
+  "jer.dim.steamworks_realm": "Tvaika valstība"
+}

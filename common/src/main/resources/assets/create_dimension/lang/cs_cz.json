@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Parní říše",
+  "item.create_dimension.steamworks_realm": "Zapalovač portálu do Parní říše",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Použij tento zapalovač na rám portálu z vlakového pláště pro otevření brány do Parní říše.\n§7Vyrábí se ze slitiny andezitu a pazourku.",
+
+  "create_dimension.ponder.train_portal.header": "Vytvoření a zapálení portálu do Parní říše",
+  "create_dimension.ponder.train_portal.text_1": "Postav rám 2x3 z vlakového pláště",
+  "create_dimension.ponder.train_portal.text_2": "a zapal jej zapalovačem Parní říše pro otevření portálu.",
+  "create_dimension.ponder.train_portal.text_3": "§7Vlaky mohou portálem projíždět stejně jako Nether portálem.\nStačí položit koleje přímo před portál a propojit tak své tratě mezi dimenzemi!",
+  "create_dimension.ponder.tag.portal": "Portál",
+
+  "jer.dim.create_dimension:steamworks_realm": "Parní říše",
+  "jer.dim.create_dimension.steamworks_realm": "Parní říše",
+  "jer.dim.steamworks_realm": "Parní říše"
+}

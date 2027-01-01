@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Reino do Vapor",
+  "item.create_dimension.steamworks_realm": "Isqueiro do Portal do Reino do Vapor",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Usa este isqueiro numa moldura de portal em revestimento de comboio para abrir uma passagem para o Reino do Vapor.\n§7Fabrica-se com liga de andesita e sílex.",
+
+  "create_dimension.ponder.train_portal.header": "Criar e acender um portal do Reino do Vapor",
+  "create_dimension.ponder.train_portal.text_1": "Constrói uma moldura 2x3 com revestimentos de comboio",
+  "create_dimension.ponder.train_portal.text_2": "e acende-a com o isqueiro do Reino do Vapor para abrir o portal.",
+  "create_dimension.ponder.train_portal.text_3": "§7Os comboios podem atravessar o portal tal como num portal do Nether.\nBasta colocar carris diretamente em frente ao portal para ligar as tuas linhas entre dimensões!",
+  "create_dimension.ponder.tag.portal": "Portal",
+
+  "jer.dim.create_dimension:steamworks_realm": "Reino do Vapor",
+  "jer.dim.create_dimension.steamworks_realm": "Reino do Vapor",
+  "jer.dim.steamworks_realm": "Reino do Vapor"
+}

@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Dampværksriget",
+  "item.create_dimension.steamworks_realm": "Dampværksrigets portaltænder",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Brug denne tænder på en portalramme af togkabinet for at åbne en port til Dampværksriget.\n§7Fremstilles med andesitlegering og flint.",
+
+  "create_dimension.ponder.train_portal.header": "Byg og tænd en portal til Dampværksriget",
+  "create_dimension.ponder.train_portal.text_1": "Byg en 2x3-ramme med togkabinetter",
+  "create_dimension.ponder.train_portal.text_2": "og tænd den med Dampværksrigets tænder for at åbne portalen.",
+  "create_dimension.ponder.train_portal.text_3": "§7Tog kan køre igennem portalen ligesom en Netherportal.\nPlacer blot skinner direkte foran portalen for at forbinde dine strækninger på tværs af dimensioner!",
+  "create_dimension.ponder.tag.portal": "Portal",
+
+  "jer.dim.create_dimension:steamworks_realm": "Dampværksriget",
+  "jer.dim.create_dimension.steamworks_realm": "Dampværksriget",
+  "jer.dim.steamworks_realm": "Dampværksriget"
+}

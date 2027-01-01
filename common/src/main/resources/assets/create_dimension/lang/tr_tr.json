@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Buhar Diyarı",
+  "item.create_dimension.steamworks_realm": "Buhar Diyarı Portal Ateşleyicisi",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Buhar Diyarı'na bir geçit açmak için bu ateşleyiciyi tren kasasından yapılmış bir portal çerçevesinde kullanın.\n§7Andezit alaşımı ve çakmak taşı ile üretilir.",
+
+  "create_dimension.ponder.train_portal.header": "Buhar Diyarı Portalı Oluşturma ve Yakma",
+  "create_dimension.ponder.train_portal.text_1": "Tren kasaları kullanarak 2x3 boyutunda bir çerçeve inşa edin",
+  "create_dimension.ponder.train_portal.text_2": "ve portalı açmak için Buhar Diyarı Ateşleyicisi ile yakın.",
+  "create_dimension.ponder.train_portal.text_3": "§7Trenler, tıpkı bir Nether portalı gibi bu portaldan geçebilir.\nRaylarınızı boyutlar arasında bağlamak için portalın hemen önüne ray yerleştirmeniz yeterli!",
+  "create_dimension.ponder.tag.portal": "Portal",
+
+  "jer.dim.create_dimension:steamworks_realm": "Buhar Diyarı",
+  "jer.dim.create_dimension.steamworks_realm": "Buhar Diyarı",
+  "jer.dim.steamworks_realm": "Buhar Diyarı"
+}

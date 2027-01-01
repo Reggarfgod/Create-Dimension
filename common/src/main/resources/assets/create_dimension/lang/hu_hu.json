@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Gőzművek Birodalma",
+  "item.create_dimension.steamworks_realm": "Gőzművek Birodalma portálgyújtó",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Használd ezt a gyújtót egy vonatburkolatból épített portálkereten, hogy átjárót nyiss a Gőzművek Birodalmába.\n§7Andezitötvözetből és kovakőből készül.",
+
+  "create_dimension.ponder.train_portal.header": "Gőzművek Birodalma portál építése és meggyújtása",
+  "create_dimension.ponder.train_portal.text_1": "Építs egy 2x3-as keretet vonatburkolatokból",
+  "create_dimension.ponder.train_portal.text_2": "és gyújtsd meg a Gőzművek Birodalma gyújtóval a portál megnyitásához.",
+  "create_dimension.ponder.train_portal.text_3": "§7A vonatok ugyanúgy áthaladhatnak a portálon, mint egy Nether portálon.\nCsak helyezz síneket közvetlenül a portál elé, hogy összekösd a vasútvonalaidat a dimenziók között!",
+  "create_dimension.ponder.tag.portal": "Portál",
+
+  "jer.dim.create_dimension:steamworks_realm": "Gőzművek Birodalma",
+  "jer.dim.create_dimension.steamworks_realm": "Gőzművek Birodalma",
+  "jer.dim.steamworks_realm": "Gőzművek Birodalma"
+}

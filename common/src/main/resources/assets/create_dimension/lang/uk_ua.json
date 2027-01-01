@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Парове царство",
+  "item.create_dimension.steamworks_realm": "Запальничка порталу до Парового царства",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Використовуйте цю запальничку на рамці порталу із залізничного корпусу, щоб відкрити прохід до Парового царства.\n§7Створюється з андезитового сплаву та кременю.",
+
+  "create_dimension.ponder.train_portal.header": "Створення та запалювання порталу до Парового царства",
+  "create_dimension.ponder.train_portal.text_1": "Побудуйте рамку 2x3 із залізничного корпусу",
+  "create_dimension.ponder.train_portal.text_2": "та запаліть її запальничкою Парового царства, щоб відкрити портал.",
+  "create_dimension.ponder.train_portal.text_3": "§7Потяги можуть проходити крізь портал так само, як крізь портал до Незеру.\nПросто прокладіть рейки прямо перед порталом, щоб з'єднати колії між вимірами!",
+  "create_dimension.ponder.tag.portal": "Портал",
+
+  "jer.dim.create_dimension:steamworks_realm": "Парове царство",
+  "jer.dim.create_dimension.steamworks_realm": "Парове царство",
+  "jer.dim.steamworks_realm": "Парове царство"
+}

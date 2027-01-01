@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "عالم البخار",
+  "item.create_dimension.steamworks_realm": "مشعل بوابة عالم البخار",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "استخدم هذا المشعل على إطار بوابة من غلاف القطار لفتح ممر إلى عالم البخار.\n§7يُصنع من سبيكة الأنديسيت والصوان.",
+
+  "create_dimension.ponder.train_portal.header": "إنشاء وإشعال بوابة عالم البخار",
+  "create_dimension.ponder.train_portal.text_1": "ابنِ إطارًا بحجم 2x3 باستخدام أغلفة القطار",
+  "create_dimension.ponder.train_portal.text_2": "وأشعله بمشعل عالم البخار لفتح البوابة.",
+  "create_dimension.ponder.train_portal.text_3": "§7يمكن للقطارات المرور عبر البوابة تمامًا مثل بوابة النذر.\nما عليك سوى وضع السكك الحديدية أمام البوابة مباشرة لربط مساراتك عبر الأبعاد!",
+  "create_dimension.ponder.tag.portal": "البوابة",
+
+  "jer.dim.create_dimension:steamworks_realm": "عالم البخار",
+  "jer.dim.create_dimension.steamworks_realm": "عالم البخار",
+  "jer.dim.steamworks_realm": "عالم البخار"
+}

@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "ממלכת הקיטור",
+  "item.create_dimension.steamworks_realm": "מצית שער ממלכת הקיטור",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "השתמש במצית זה על מסגרת שער ממעטפת רכבת כדי לפתוח מעבר לממלכת הקיטור.\n§7מיוצר מסגסוגת אנדזיט וצור.",
+
+  "create_dimension.ponder.train_portal.header": "בניית והדלקת שער לממלכת הקיטור",
+  "create_dimension.ponder.train_portal.text_1": "בנה מסגרת 2x3 באמצעות מעטפות רכבת",
+  "create_dimension.ponder.train_portal.text_2": "והדלק אותה עם מצית ממלכת הקיטור כדי לפתוח את השער.",
+  "create_dimension.ponder.train_portal.text_3": "§7רכבות יכולות לעבור דרך השער בדיוק כמו בשער נת'ר.\nפשוט הנח מסילות ישירות מול השער כדי לחבר את הקווים שלך בין ממדים!",
+  "create_dimension.ponder.tag.portal": "שער",
+
+  "jer.dim.create_dimension:steamworks_realm": "ממלכת הקיטור",
+  "jer.dim.create_dimension.steamworks_realm": "ממלכת הקיטור",
+  "jer.dim.steamworks_realm": "ממלכת הקיטור"
+}

@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Garų karalystė",
+  "item.create_dimension.steamworks_realm": "Garų karalystės portalo uždegiklis",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Naudok šį uždegiklį ant traukinio korpuso portalo rėmo, kad atvertum vartus į Garų karalystę.\n§7Gaminamas iš andezito lydinio ir titnago.",
+
+  "create_dimension.ponder.train_portal.header": "Garų karalystės portalo kūrimas ir uždegimas",
+  "create_dimension.ponder.train_portal.text_1": "Pastatyk 2x3 rėmą iš traukinio korpusų",
+  "create_dimension.ponder.train_portal.text_2": "ir uždek jį Garų karalystės uždegikliu, kad atvertum portalą.",
+  "create_dimension.ponder.train_portal.text_3": "§7Traukiniai gali pravažiuoti pro portalą taip pat kaip pro Nether portalą.\nTiesiog padėk bėgius tiesiai prieš portalą, kad sujungtum savo linijas tarp dimensijų!",
+  "create_dimension.ponder.tag.portal": "Portalas",
+
+  "jer.dim.create_dimension:steamworks_realm": "Garų karalystė",
+  "jer.dim.create_dimension.steamworks_realm": "Garų karalystė",
+  "jer.dim.steamworks_realm": "Garų karalystė"
+}

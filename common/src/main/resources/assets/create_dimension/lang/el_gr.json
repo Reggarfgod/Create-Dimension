@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Βασίλειο του Ατμού",
+  "item.create_dimension.steamworks_realm": "Αναπτήρας Πύλης Βασιλείου του Ατμού",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Χρησιμοποιήστε αυτόν τον αναπτήρα σε ένα πλαίσιο πύλης από περίβλημα τρένου για να ανοίξετε μια πύλη προς το Βασίλειο του Ατμού.\n§7Κατασκευάζεται με κράμα ανδεσίτη και πυρόλιθο.",
+
+  "create_dimension.ponder.train_portal.header": "Δημιουργία και άναμμα πύλης Βασιλείου του Ατμού",
+  "create_dimension.ponder.train_portal.text_1": "Χτίστε ένα πλαίσιο 2x3 χρησιμοποιώντας περιβλήματα τρένου",
+  "create_dimension.ponder.train_portal.text_2": "και ανάψτε το με τον αναπτήρα του Βασιλείου του Ατμού για να ανοίξετε την πύλη.",
+  "create_dimension.ponder.train_portal.text_3": "§7Τα τρένα μπορούν να περνούν μέσα από την πύλη όπως σε μια πύλη του Nether.\nΑπλώς τοποθετήστε ράγες ακριβώς μπροστά από την πύλη για να συνδέσετε τις γραμμές σας μεταξύ διαστάσεων!",
+  "create_dimension.ponder.tag.portal": "Πύλη",
+
+  "jer.dim.create_dimension:steamworks_realm": "Βασίλειο του Ατμού",
+  "jer.dim.create_dimension.steamworks_realm": "Βασίλειο του Ατμού",
+  "jer.dim.steamworks_realm": "Βασίλειο του Ατμού"
+}

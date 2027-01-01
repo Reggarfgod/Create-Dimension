@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Regne del Vapor",
+  "item.create_dimension.steamworks_realm": "Encenedor del Portal del Regne del Vapor",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Fes servir aquest encenedor en un marc de portal de revestiment de tren per obrir una porta al Regne del Vapor.\n§7Es fabrica amb aliatge d'andesita i sílex.",
+
+  "create_dimension.ponder.train_portal.header": "Crear i encendre un portal del Regne del Vapor",
+  "create_dimension.ponder.train_portal.text_1": "Construeix un marc 2x3 amb revestiments de tren",
+  "create_dimension.ponder.train_portal.text_2": "i encén-lo amb l'encenedor del Regne del Vapor per obrir el portal.",
+  "create_dimension.ponder.train_portal.text_3": "§7Els trens poden travessar el portal igual que un portal del Nether.\nNomés cal col·locar vies directament davant del portal per connectar les teves línies entre dimensions!",
+  "create_dimension.ponder.tag.portal": "Portal",
+
+  "jer.dim.create_dimension:steamworks_realm": "Regne del Vapor",
+  "jer.dim.create_dimension.steamworks_realm": "Regne del Vapor",
+  "jer.dim.steamworks_realm": "Regne del Vapor"
+}

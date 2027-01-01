@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "증기기관의 영역",
+  "item.create_dimension.steamworks_realm": "증기기관의 영역 포털 점화기",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "열차 케이싱 포털 틀에 이 점화기를 사용하면 증기기관의 영역으로 통하는 관문이 열립니다.\n§7안산암 합금과 부싯돌로 제작합니다.",
+
+  "create_dimension.ponder.train_portal.header": "증기기관의 영역 포털 생성 및 점화",
+  "create_dimension.ponder.train_portal.text_1": "열차 케이싱으로 2x3 크기의 틀을 만드세요",
+  "create_dimension.ponder.train_portal.text_2": "증기기관의 영역 점화기로 불을 붙여 포털을 여세요.",
+  "create_dimension.ponder.train_portal.text_3": "§7열차는 네더 포털과 마찬가지로 이 포털을 통과할 수 있습니다.\n포털 바로 앞에 철로를 놓기만 하면 차원을 넘어 선로를 연결할 수 있습니다!",
+  "create_dimension.ponder.tag.portal": "포털",
+
+  "jer.dim.create_dimension:steamworks_realm": "증기기관의 영역",
+  "jer.dim.create_dimension.steamworks_realm": "증기기관의 영역",
+  "jer.dim.steamworks_realm": "증기기관의 영역"
+}

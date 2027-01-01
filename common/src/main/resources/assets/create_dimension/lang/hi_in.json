@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "स्टीमवर्क्स लोक",
+  "item.create_dimension.steamworks_realm": "स्टीमवर्क्स लोक पोर्टल इग्नाइटर",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "स्टीमवर्क्स लोक का द्वार खोलने के लिए इस इग्नाइटर का उपयोग ट्रेन केसिंग के पोर्टल फ्रेम पर करें।\n§7एंडेसाइट मिश्र धातु और चकमक पत्थर से बनाएं।",
+
+  "create_dimension.ponder.train_portal.header": "स्टीमवर्क्स लोक पोर्टल बनाना और जलाना",
+  "create_dimension.ponder.train_portal.text_1": "ट्रेन केसिंग का उपयोग करके 2x3 का फ्रेम बनाएं",
+  "create_dimension.ponder.train_portal.text_2": "और पोर्टल खोलने के लिए इसे स्टीमवर्क्स लोक इग्नाइटर से जलाएं।",
+  "create_dimension.ponder.train_portal.text_3": "§7ट्रेनें नेदर पोर्टल की तरह ही इस पोर्टल से गुज़र सकती हैं।\nआयामों के बीच अपनी पटरियों को जोड़ने के लिए बस पोर्टल के ठीक सामने ट्रैक लगाएं!",
+  "create_dimension.ponder.tag.portal": "पोर्टल",
+
+  "jer.dim.create_dimension:steamworks_realm": "स्टीमवर्क्स लोक",
+  "jer.dim.create_dimension.steamworks_realm": "स्टीमवर्क्स लोक",
+  "jer.dim.steamworks_realm": "स्टीमवर्क्स लोक"
+}

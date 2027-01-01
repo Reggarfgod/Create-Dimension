@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Alam Wap",
+  "item.create_dimension.steamworks_realm": "Pencucuh Portal Alam Wap",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Gunakan pencucuh ini pada bingkai portal selongsong kereta api untuk membuka laluan ke Alam Wap.\n§7Hasilkan menggunakan Aloi Andesit dan Batu Api.",
+
+  "create_dimension.ponder.train_portal.header": "Membina dan Menyalakan Portal Alam Wap",
+  "create_dimension.ponder.train_portal.text_1": "Bina bingkai 2x3 menggunakan selongsong kereta api",
+  "create_dimension.ponder.train_portal.text_2": "dan nyalakannya dengan Pencucuh Alam Wap untuk membuka portal.",
+  "create_dimension.ponder.train_portal.text_3": "§7Kereta api boleh melalui portal ini sama seperti Portal Nether.\nLetakkan sahaja landasan betul-betul di hadapan portal untuk menyambungkan rel merentas dimensi!",
+  "create_dimension.ponder.tag.portal": "Portal",
+
+  "jer.dim.create_dimension:steamworks_realm": "Alam Wap",
+  "jer.dim.create_dimension.steamworks_realm": "Alam Wap",
+  "jer.dim.steamworks_realm": "Alam Wap"
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": [
+    "${mod_authors}"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/create-dimension-steamworks-realm",
+    "sources": "https://github.com/Reggarfgod/Create-Dimension",
+    "issues": "https://github.com/Reggarfgod/Create-Dimension/issues"
+  },
+  "license": "${mod_license}",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.reggarf.mods.create_dimension.CreateDimensionMod"
+    ],
+    "client": [
+      "com.reggarf.mods.create_dimension.CreateDimensionModClient"
+    ]
+  },
+  "mixins": [
+    "create_dimension.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": "${fabric_loader_range}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=17",
+    "create": "${create_version_range}",
+    "forgeconfigapiport": ">=8.0.0",
+    "better_lib": ">=3.0.0"
+  }
+}

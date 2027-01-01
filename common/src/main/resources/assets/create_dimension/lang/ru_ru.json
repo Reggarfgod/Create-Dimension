@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Паровое царство",
+  "item.create_dimension.steamworks_realm": "Зажигалка портала в Паровое царство",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Используйте эту зажигалку на рамке портала из железнодорожного корпуса, чтобы открыть проход в Паровое царство.\n§7Создаётся из андезитового сплава и кремня.",
+
+  "create_dimension.ponder.train_portal.header": "Создание и активация портала в Паровое царство",
+  "create_dimension.ponder.train_portal.text_1": "Постройте рамку 2x3 из железнодорожного корпуса",
+  "create_dimension.ponder.train_portal.text_2": "и подожгите её зажигалкой Парового царства, чтобы открыть портал.",
+  "create_dimension.ponder.train_portal.text_3": "§7Поезда могут проходить через этот портал так же, как через портал в Незер.\nПросто проложите рельсы прямо перед порталом, чтобы соединить пути между измерениями!",
+  "create_dimension.ponder.tag.portal": "Портал",
+
+  "jer.dim.create_dimension:steamworks_realm": "Паровое царство",
+  "jer.dim.create_dimension.steamworks_realm": "Паровое царство",
+  "jer.dim.steamworks_realm": "Паровое царство"
+}

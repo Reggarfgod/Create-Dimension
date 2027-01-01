@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.reggarf.mods.create_dimension.mixins",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "AllPortalTracksMixin"
+  ],
+  "client": [
+    "DimensionSpecialEffectsAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

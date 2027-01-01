@@ -74,6 +74,10 @@ sourceSets.main.resources { srcDir 'src/generated/resources' }
 repositories {
     maven { url = "https://maven.createmod.net" }
     maven { url = "https://maven.ithundxr.dev/mirror" }
+    maven { url = "https://maven.blamejared.com/" }
+    maven { url = "https://maven.architectury.dev/" }
+    maven { url = "https://maven.ftb.dev/releases" }
+    maven { url = "https://api.modrinth.com/maven" }
     maven { url = "https://raw.githubusercontent.com/Fuzss/modresources/main/maven/" }
     maven { url = "https://cursemaven.com" }
     mavenCentral()
@@ -82,20 +86,27 @@ repositories {
 dependencies {
     minecraft "net.minecraftforge:forge:${rootProject.forge_1_20_1_minecraft_version}-${rootProject.forge_1_20_1_forge_version}"
 
-    implementation fg.deobf("curse.maven:jei-238222:6075247")
+    compileOnly(fg.deobf("mezz.jei:jei-1.20.1-common-api:15.75.0.244"))
+    compileOnly(fg.deobf("mezz.jei:jei-1.20.1-forge-api:15.75.0.244"))
+    runtimeOnly(fg.deobf("mezz.jei:jei-1.20.1-forge:15.75.0.244"))
+    runtimeOnly(fg.deobf("net.mezzdev.config:mezz_config-1.20.1-forge:0.7.6"))
     implementation fg.deobf("curse.maven:just-enough-resources-jer-240630:5057220")
-    implementation fg.deobf("curse.maven:ftb-chunks-forge-314906:5956390")
-    implementation fg.deobf("curse.maven:architectury-api-419699:5137938")
-    implementation fg.deobf("curse.maven:ftb-teams-forge-404468:6130786")
-    implementation fg.deobf("curse.maven:ftb-library-forge-404465:6807424")
+    implementation(fg.deobf("dev.architectury:architectury-forge:9.2.14"))
+    implementation(fg.deobf("dev.ftb.mods:ftb-library-forge:2001.2.13")) { transitive = false }
+    implementation(fg.deobf("dev.ftb.mods:ftb-teams-forge:2001.3.2")) { transitive = false }
+    // 2001.3.9 omits ftb-chunks-common-refmap.json and crashes in Forge dev runs
+    implementation(fg.deobf("dev.ftb.mods:ftb-chunks-forge:2001.3.8")) { transitive = false }
 
     implementation(fg.deobf("com.simibubi.create:create-${rootProject.forge_1_20_1_minecraft_version}:${rootProject.forge_1_20_1_create_version}:slim") { transitive = false })
     implementation(fg.deobf("net.createmod.ponder:Ponder-Forge-${rootProject.forge_1_20_1_minecraft_version}:${rootProject.forge_1_20_1_ponder_version}"))
     compileOnly(fg.deobf("dev.engine-room.flywheel:flywheel-forge-api-${rootProject.forge_1_20_1_minecraft_version}:${rootProject.forge_1_20_1_flywheel_version}"))
     runtimeOnly(fg.deobf("dev.engine-room.flywheel:flywheel-forge-${rootProject.forge_1_20_1_minecraft_version}:${rootProject.forge_1_20_1_flywheel_version}"))
     implementation(fg.deobf("com.tterrag.registrate:Registrate:${rootProject.forge_1_20_1_registrate_version}"))
-    compileOnly(annotationProcessor("io.github.llamalad7:mixinextras-common:0.4.1"))
-    implementation("io.github.llamalad7:mixinextras-forge:0.4.1")
+    compileOnly(annotationProcessor("io.github.llamalad7:mixinextras-common:0.5.5"))
+    implementation("io.github.llamalad7:mixinextras-forge:0.5.5")
+
+    // Better Library Forge 1.20.1 (v3.0.0+1.20.1-forge)
+    implementation(fg.deobf("maven.modrinth:better-library:OjAJciuN"))
 
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
 }

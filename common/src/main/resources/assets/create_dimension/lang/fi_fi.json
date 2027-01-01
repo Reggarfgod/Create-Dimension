@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Höyrykoneiden valtakunta",
+  "item.create_dimension.steamworks_realm": "Höyrykoneiden valtakunnan portaalisytytin",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Käytä tätä sytytintä junakotelosta tehtyyn portaalikehykseen avataksesi kulkuyhteyden Höyrykoneiden valtakuntaan.\n§7Valmistetaan andesiittiseoksesta ja piikivestä.",
+
+  "create_dimension.ponder.train_portal.header": "Höyrykoneiden valtakunnan portaalin rakentaminen ja sytyttäminen",
+  "create_dimension.ponder.train_portal.text_1": "Rakenna 2x3-kehys junakoteloista",
+  "create_dimension.ponder.train_portal.text_2": "ja sytytä se Höyrykoneiden valtakunnan sytyttimellä portaalin avaamiseksi.",
+  "create_dimension.ponder.train_portal.text_3": "§7Junat voivat kulkea portaalin läpi aivan kuten Hornan portaalista.\nAseta vain raiteet suoraan portaalin eteen yhdistääksesi rataverkkosi ulottuvuuksien välillä!",
+  "create_dimension.ponder.tag.portal": "Portaali",
+
+  "jer.dim.create_dimension:steamworks_realm": "Höyrykoneiden valtakunta",
+  "jer.dim.create_dimension.steamworks_realm": "Höyrykoneiden valtakunta",
+  "jer.dim.steamworks_realm": "Höyrykoneiden valtakunta"
+}

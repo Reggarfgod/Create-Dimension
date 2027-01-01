@@ -1,0 +1,16 @@
+{
+  "item_group.create_dimension.create_dimension_tab": "Create: Dimension",
+  "biome.create_dimension.mining": "Stoomwerkrijk",
+  "item.create_dimension.steamworks_realm": "Stoomwerkrijk-portaalontsteker",
+  "tooltip.create_dimension.steamworks_realm_igniter.tooltip": "Gebruik deze ontsteker op een portaalframe van treinbehuizing om een doorgang naar het Stoomwerkrijk te openen.\n§7Gemaakt van andesietlegering en vuursteen.",
+
+  "create_dimension.ponder.train_portal.header": "Een Stoomwerkrijk-portaal maken en aansteken",
+  "create_dimension.ponder.train_portal.text_1": "Bouw een frame van 2x3 met treinbehuizing",
+  "create_dimension.ponder.train_portal.text_2": "en steek het aan met de Stoomwerkrijk-ontsteker om het portaal te openen.",
+  "create_dimension.ponder.train_portal.text_3": "§7Treinen kunnen door het portaal rijden, net als bij een Netherportaal.\nPlaats eenvoudig rails recht voor het portaal om je sporen tussen dimensies te verbinden!",
+  "create_dimension.ponder.tag.portal": "Portaal",
+
+  "jer.dim.create_dimension:steamworks_realm": "Stoomwerkrijk",
+  "jer.dim.create_dimension.steamworks_realm": "Stoomwerkrijk",
+  "jer.dim.steamworks_realm": "Stoomwerkrijk"
+}
